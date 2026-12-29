@@ -119,4 +119,26 @@ I build scalable backend systems, explore cloud architectures, and experiment wi
 <summary><b>4. NPTEL Certification | Advanced Distributed Systems</b> <i>(Jul 2026 – Oct 2026)</i></summary>
 <br/>
 
-[![NPTEL]([https://img.shields.io/badge/NPTEL%20%2F%20SWAYAM-IIT_Certified-orange?style=flat](https://img.shields.io/badge/NPTEL%20%2F%20SWAYAM-IIT_Certified-orange?style=flat)
+[![NPTEL](https://img.shields.io/badge/NPTEL%20%2F%20SWAYAM-IIT_Certified-orange?style=flat-square)](https://nptel.ac.in/)
+[![IIT Madras](https://img.shields.io/badge/IIT_Madras-Certified-blue?style=flat-square)](https://www.iitm.ac.in/)
+[![Credits](https://img.shields.io/badge/Academic_Credits-4_Recommended-brightgreen?style=flat-square)](#)
+
+* **Issuing Authority:** NPTEL, Ministry of Education (Govt. of India) & IIT Madras
+* **Timeline:** Jul 2026 – Oct 2026 (12-Week Course)
+* **Roll Number / Verification ID:** `NPTEL26CS169S856502362`
+* **Score & Evaluation:** Consolidated Score: 55% | Online Assignments: 24.69/25
+* **Domain:** Distributed Algorithms, Consensus & Scalable Systems Architecture
+* **Core Competencies:**
+  * Clock Synchronization & Causality (Lamport Timestamps, Vector Clocks).
+  * Distributed Mutual Exclusion Algorithms (Ricart-Agarwala, Maekawa, Suzuki-Kasami Token).
+  * Leader Election & Spanning Trees (Chang-Roberts, GHS Distributed MST Algorithm).
+  * Global State Detection & Consistent Cut (Chandy-Lamport Snapshot Algorithm).
+  * P2P Overlay Networks & Distributed Hash Tables (Chord, Pastry, Epidemic/Gossip Protocols).
+
+<p align="center">
+  <img src="cert_nptel_ads.png" alt="NPTEL Advanced Distributed Systems Certificate" width="85%" />
+</p>
+
+[![View NPTEL Certificate](https://img.shields.io/badge/View_NPTEL_Certificate-Google_Drive-EA4335?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1MprgssSnN4AzeIbco9cDvCB2oHcnZwZZ/view?usp=drivesdk)
+
+</details>
