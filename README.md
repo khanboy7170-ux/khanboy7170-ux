@@ -60,6 +60,10 @@ I build scalable backend systems, explore cloud architectures, and experiment wi
   * Engineered rule-based support bot modules with structured JSON response payloads.
   * Handled query routing and automated fallback mechanisms for technical customer support.
 
+<p align="center">
+  <img src="cert_ai_codec.png" alt="Codec Technologies AI Internship Certificate" width="85%" />
+</p>
+
 [![View AI Certificate](https://img.shields.io/badge/View_AICTE_Certificate-Google_Drive-34A853?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1yznohwx1w6TVbfJrjGXpG3WARR6_mfs2/view?usp=drivesdk)
 
 </details>
@@ -80,6 +84,10 @@ I build scalable backend systems, explore cloud architectures, and experiment wi
   * Built automation scripts for data sanitization, request throttling, and payload formatting.
 * **Source Repository:** [Codect-Python-Internship-Projects](https://github.com/khanboy7170-ux/Codect-Python-Internship-Projects)
 
+<p align="center">
+  <img src="cert_python_codec.png" alt="Codec Technologies Python Internship Certificate" width="85%" />
+</p>
+
 [![View Python Certificate](https://img.shields.io/badge/View_Python_Certificate-Google_Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1HqCyJD_rF8d_AwR5cr1Lqhi-E0SRfkqN/view?usp=drivesdk)
 
 </details>
@@ -97,6 +105,10 @@ I build scalable backend systems, explore cloud architectures, and experiment wi
 * **Domain:** Digital Logic Design & Hardware Description Language (HDL)
 * **Core Competencies:** Verilog HDL, RTL Design, Combinational & Sequential Logic minimization, and Finite State Machines (FSM).
 
+<p align="center">
+  <img src="cert_nptel_verilog.png" alt="NPTEL Digital Circuits & Hardware Modeling in Verilog Certificate" width="85%" />
+</p>
+
 [![View NPTEL Certificate](https://img.shields.io/badge/View_NPTEL_Certificate-Google_Drive-EA4335?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1kUBNSIjP8ZnXqcnjrCgX9OQ1K1IABbzv/view?usp=drivesdk)
 
 </details>
@@ -107,24 +119,4 @@ I build scalable backend systems, explore cloud architectures, and experiment wi
 <summary><b>4. NPTEL Certification | Advanced Distributed Systems</b> <i>(Jul 2026 – Oct 2026)</i></summary>
 <br/>
 
-[![NPTEL](https://img.shields.io/badge/NPTEL%20%2F%20SWAYAM-IIT_Certified-orange?style=flat-square)](https://nptel.ac.in/)
-[![IIT Madras](https://img.shields.io/badge/IIT_Madras-Certified-blue?style=flat-square)](https://www.iitm.ac.in/)
-[![Credits](https://img.shields.io/badge/Academic_Credits-4_Recommended-brightgreen?style=flat-square)](#)
-
-* **Issuing Authority:** NPTEL, Ministry of Education (Govt. of India) & IIT Madras[span_5](start_span)[span_5](end_span)
-* **Timeline:** Jul 2026 – Oct 2026 (12-Week Course)[span_6](start_span)[span_6](end_span)
-* **Roll Number / Verification ID:** `NPTEL26CS169S856502362`[span_7](start_span)[span_7](end_span)
-* **Score & Evaluation:** Consolidated Score: 55% | Online Assignments: 24.69/25[span_8](start_span)[span_8](end_span)
-* **Domain:** Distributed Algorithms, Consensus & Scalable Systems Architecture[span_9](start_span)[span_9](end_span)
-* **Core Competencies:**
-  * Clock Synchronization & Causality (Lamport Timestamps, Vector Clocks).
-  * Distributed Mutual Exclusion Algorithms (Ricart-Agarwala, Maekawa, Suzuki-Kasami Token).
-  * Leader Election & Spanning Trees (Chang-Roberts, GHS Distributed MST Algorithm).
-  * Global State Detection & Consistent Cut (Chandy-Lamport Snapshot Algorithm).
-  * P2P Overlay Networks & Distributed Hash Tables (Chord, Pastry, Epidemic/Gossip Protocols).
-
-[![View NPTEL Certificate](https://img.shields.io/badge/View_NPTEL_Certificate-Google_Drive-EA4335?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1MprgssSnN4AzeIbco9cDvCB2oHcnZwZZ/view?usp=drivesdk)
-
-</details>
-
----
+[![NPTEL]([https://img.shields.io/badge/NPTEL%20%2F%20SWAYAM-IIT_Certified-orange?style=flat](https://img.shields.io/badge/NPTEL%20%2F%20SWAYAM-IIT_Certified-orange?style=flat)
